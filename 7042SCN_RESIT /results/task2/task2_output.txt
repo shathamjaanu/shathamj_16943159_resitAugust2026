@@ -1,0 +1,15 @@
+STANDARD BEETLE (10,000 simulations)
+   games: 10000
+    mean: 44.34
+  median: 42.0
+ minimum: 15
+ maximum: 128
+
+MUTANT: ONE BODY + TWO COMPLETE HEADS (10,000 simulations)
+   games: 10000
+    mean: 50.84
+  median: 49.0
+ minimum: 22
+ maximum: 128
+
+Mean extra rolls for mutant: 6.5
